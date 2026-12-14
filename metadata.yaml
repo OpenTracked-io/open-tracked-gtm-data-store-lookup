@@ -2,6 +2,8 @@ homepage: "https://opentracked.io"
 documentation: "https://docs.opentracked.io/google-tag-manager"
 versions:
   # Each version is the commit that holds that version of template.tpl. Newest first.
+  - sha: 4003b92203b583db1b04b8c3abe2e89410cb90b5
+    changeNotes: "URL permissions allow the request paths, 96px icon, latest code."
   - sha: 159f6180c438d6f34d8065591486eb3de7fd6e82
     changeNotes: "Own icon with the Open Tracked mark."
   - sha: b49ff1f10299fff4e0dbdd3faf1c0006bff3dc8b
